@@ -11,6 +11,12 @@ version_major=1
 version_minor=0
 version_bugfix=0
 
+[links]
+
+HEVLIB_GITHUB={
+"URL": "https://github.com/rwqfsfasxc100/HevLib-Achievement-Icons"
+}
+
 [library]
 
 is_library=true
