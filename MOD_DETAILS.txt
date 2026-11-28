@@ -1,9 +1,7 @@
-;MOD_ID|hev.LIBRARY.discord_rpc
-;MOD_NAME|HevLib Discord RPC
+;MOD_ID|hev.LIBRARY.AchievementIcons
+;MOD_NAME|HevLib Achievement Icons
 ;AUTHOR|__hev
 
-[center][b]HevLib Discord RPC[/b][/center]
+[center][b]HevLib Achievement Icons[/b][/center]
 
-Library extension for HevLib that provides samsface's godot discord game SDK library to HevLib for use with it's Discord RPC implementation.
-
-[b]Successor to the previous application-based Delta-V Discord RPC[/b]
+Library extension for HevLib that provides the game's achievement icons for all systems that require use of them.
