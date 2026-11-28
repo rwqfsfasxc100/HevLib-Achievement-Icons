@@ -1,0 +1,25 @@
+[mod_information]
+
+name="HEVLIB_ACHIEVEMENTICONS_NAME"
+id="hev.LIBRARY.AchievementIcons"
+description="HEVLIB_ACHIEVEMENTICONS_DESC"
+brief="HEVLIB_ACHIEVEMENTMENU_BRIEF"
+author="__hev"
+
+[version]
+
+version_major=1
+version_minor=0
+version_bugfix=0
+
+[library]
+
+is_library=true
+
+[manifest_definitions]
+
+manifest_version=2.3
+dependancy_mod_ids=[ {
+"blocking": true,
+"mod_id": "hev.LIBRARY"
+} ]
